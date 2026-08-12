@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Make a Wish 🎂</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page">
+
+        <div class="card">
+
+            <div class="heart">
+                ✨
+            </div>
+
+            <h1>
+                Make a Wish 🎂
+            </h1>
+
+            <p>
+                Close your eyes for a second...
+                <br>
+                then blow the candle! 🕯️
+            </p>
+
+            <!-- Cake -->
+            <div class="cake">
+
+                🎂
+
+                <div>
+                    <span
+                        id="candle"
+                        class="candle"
+                        onclick="blowCandle()"
+                    >
+                        🕯️
+                    </span>
+                </div>
+
+            </div>
+
+            <p id="wishMsg">
+                Tap the candle when you're ready 💕
+            </p>
+
+            <button
+                id="blowBtn"
+                class="btn"
+                onclick="blowCandle()"
+            >
+                Blow Candle 🕯️
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

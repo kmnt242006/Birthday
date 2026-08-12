@@ -1,0 +1,559 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Pacifico&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Baloo 2", sans-serif;
+    color: #5b4964;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff7fb,
+            #f5f0ff,
+            #fff9e9
+        );
+
+    overflow-x: hidden;
+}
+
+/* =========================
+   MAIN PAGE
+========================= */
+
+.page {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 30px 18px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card {
+    width: min(720px, 94vw);
+
+    padding: 45px 28px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.78);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+
+    border-radius: 32px;
+
+    box-shadow:
+        0 20px 60px
+        rgba(130, 92, 145, 0.15);
+
+    position: relative;
+
+    z-index: 2;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+h1 {
+    font-family: "Pacifico", cursive;
+
+    color: #b86ba8;
+
+    font-size:
+        clamp(2.2rem, 7vw, 4rem);
+
+    line-height: 1.3;
+
+    margin: 10px 0 18px;
+}
+
+h2 {
+    color: #8b6aa8;
+
+    font-size: 2rem;
+
+    margin-bottom: 15px;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+p {
+    font-size: 1.12rem;
+
+    line-height: 1.8;
+
+    margin: 10px auto;
+}
+
+.small {
+    font-size: 0.95rem;
+
+    opacity: 0.7;
+}
+
+/* =========================
+   HEART
+========================= */
+
+.heart {
+    font-size: 4rem;
+
+    animation:
+        floating 2.5s ease-in-out infinite;
+}
+
+@keyframes floating {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn {
+    border: none;
+
+    cursor: pointer;
+
+    margin: 12px 5px;
+
+    padding: 13px 25px;
+
+    border-radius: 999px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #d998c9,
+            #9e8bd7
+        );
+
+    color: white;
+
+    font-family: "Baloo 2", sans-serif;
+
+    font-size: 1rem;
+
+    font-weight: 600;
+
+    box-shadow:
+        0 8px 20px
+        rgba(158, 139, 215, 0.25);
+
+    transition: 0.25s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 25px
+        rgba(158, 139, 215, 0.35);
+}
+
+/* =========================
+   INPUT
+========================= */
+
+input {
+    width: min(380px, 90%);
+
+    padding: 14px 18px;
+
+    border: 2px solid #eadcf0;
+
+    border-radius: 18px;
+
+    outline: none;
+
+    background: white;
+
+    font-family: "Baloo 2", sans-serif;
+
+    font-size: 1rem;
+
+    margin: 10px;
+}
+
+input:focus {
+    border-color: #c69bd0;
+
+    box-shadow:
+        0 0 0 4px
+        rgba(198, 155, 208, 0.12);
+}
+
+/* =========================
+   ERROR
+========================= */
+
+.error {
+    min-height: 28px;
+
+    color: #c66d8c;
+
+    font-weight: 600;
+}
+
+/* =========================
+   SPARKLES
+========================= */
+
+.sparkles span {
+    position: absolute;
+
+    font-size: 25px;
+
+    opacity: 0.65;
+
+    animation:
+        drift 5s ease-in-out infinite;
+}
+
+.sparkles span:nth-child(1) {
+    left: 8%;
+    top: 18%;
+}
+
+.sparkles span:nth-child(2) {
+    right: 12%;
+    top: 25%;
+
+    animation-delay: 1s;
+}
+
+.sparkles span:nth-child(3) {
+    left: 15%;
+    bottom: 20%;
+
+    animation-delay: 2s;
+}
+
+.sparkles span:nth-child(4) {
+    right: 18%;
+    bottom: 16%;
+
+    animation-delay: 3s;
+}
+
+@keyframes drift {
+
+    0% {
+        transform:
+            translateY(0)
+            rotate(0deg);
+    }
+
+    50% {
+        transform:
+            translateY(-20px)
+            rotate(8deg);
+    }
+
+    100% {
+        transform:
+            translateY(0)
+            rotate(0deg);
+    }
+
+}
+
+/* =========================
+   QUIZ
+========================= */
+
+.quiz-option {
+    display: block;
+
+    width: min(500px, 90%);
+
+    margin: 10px auto;
+
+    padding: 14px;
+
+    border: 2px solid #eadcf0;
+
+    border-radius: 16px;
+
+    background: white;
+
+    color: #5b4964;
+
+    cursor: pointer;
+
+    font-family:
+        "Baloo 2",
+        sans-serif;
+
+    font-size: 1rem;
+
+    transition: 0.2s;
+}
+
+.quiz-option:hover {
+    background: #fff3fa;
+
+    transform: translateY(-2px);
+}
+
+.result {
+    min-height: 32px;
+
+    color: #a66396;
+
+    font-weight: 600;
+
+    margin: 12px;
+}
+
+/* =========================
+   PROGRESS
+========================= */
+
+.progress {
+    width: min(500px, 90%);
+
+    height: 9px;
+
+    margin: 20px auto;
+
+    border-radius: 99px;
+
+    background: #eee2f3;
+
+    overflow: hidden;
+}
+
+.progress i {
+    display: block;
+
+    width: 33%;
+
+    height: 100%;
+
+    border-radius: 99px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #e6a5cf,
+            #a994dc
+        );
+
+    transition: width 0.4s;
+}
+
+/* =========================
+   CAKE
+========================= */
+
+.cake {
+    font-size: 7rem;
+
+    line-height: 1;
+
+    margin: 20px;
+}
+
+.candle {
+    display: inline-block;
+
+    font-size: 3rem;
+
+    cursor: pointer;
+
+    animation:
+        flicker 0.8s infinite alternate;
+}
+
+@keyframes flicker {
+
+    from {
+        filter:
+            drop-shadow(
+                0 0 3px
+                #ffd36e
+            );
+    }
+
+    to {
+        filter:
+            drop-shadow(
+                0 0 14px
+                #ffbd45
+            );
+    }
+
+}
+
+.candle.off {
+    opacity: 0.3;
+
+    animation: none;
+
+    filter: grayscale(0.5);
+}
+
+/* =========================
+   LETTER
+========================= */
+
+.letter {
+    max-width: 600px;
+
+    margin: auto;
+
+    text-align: left;
+}
+
+.letter p {
+    margin-bottom: 18px;
+}
+
+/* =========================
+   MEMORY GAME
+========================= */
+
+.game-grid {
+    width: min(430px, 90%);
+
+    margin: 22px auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 12px;
+}
+
+.tile {
+    height: 100px;
+
+    border: none;
+
+    border-radius: 18px;
+
+    background: #eadff3;
+
+    color: #7d6590;
+
+    font-size: 2rem;
+
+    cursor: pointer;
+
+    font-family:
+        "Baloo 2",
+        sans-serif;
+
+    transition: 0.2s;
+
+    box-shadow:
+        0 5px 12px
+        rgba(120, 90, 140, 0.08);
+}
+
+.tile:hover {
+    transform: scale(1.03);
+}
+
+.tile.active {
+    background: #d9c4ea;
+
+    transform: scale(1.08);
+
+    box-shadow:
+        0 0 20px
+        rgba(185, 140, 210, 0.45);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    margin-top: 22px;
+
+    opacity: 0.6;
+
+    font-size: 0.9rem;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .card {
+        padding: 35px 18px;
+
+        border-radius: 25px;
+    }
+
+    h1 {
+        font-size: 2.4rem;
+    }
+
+    h2 {
+        font-size: 1.7rem;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+    .heart {
+        font-size: 3.3rem;
+    }
+
+    .cake {
+        font-size: 5.5rem;
+    }
+
+    .candle {
+        font-size: 2.5rem;
+    }
+
+    .tile {
+        height: 80px;
+
+        font-size: 1.6rem;
+    }
+
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Quiz 🎀</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page">
+
+        <div class="card">
+
+            <div class="heart">
+                🎀
+            </div>
+
+            <h1>
+                Tiny Birthday Quiz
+            </h1>
+
+            <p id="question">
+                What is a cute night-sky favorite?
+            </p>
+
+            <div id="quizBox">
+
+                <button
+                    class="quiz-option"
+                    onclick="chooseQuiz('sun')"
+                >
+                    ☀️ Sun
+                </button>
+
+                <button
+                    class="quiz-option"
+                    onclick="chooseQuiz('moon')"
+                >
+                    🌙 Moon
+                </button>
+
+                <button
+                    class="quiz-option"
+                    onclick="chooseQuiz('cloud')"
+                >
+                    ☁️ Cloud
+                </button>
+
+            </div>
+
+            <div id="result" class="result"></div>
+
+            <div class="progress">
+                <i></i>
+            </div>
+
+            <p class="small">
+                Just for fun — no wrong feelings allowed 💗
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
